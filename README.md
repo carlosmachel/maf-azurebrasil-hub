@@ -40,6 +40,6 @@ Each episode lives in its own `maf-video-NN` repository. Every week a GitHub Act
 - **Ep. 26 — [maf-video-26](https://github.com/carlosmachel/maf-video-26)** — Confira o repositório do episódio.
 - **Ep. 27 — [Ep. 27 — Foundry Hosted Agents (.NET)](https://github.com/carlosmachel/maf-video-27)** — > Part of the **Microsoft Agent Framework** video series on [AzureBrasil.Cloud](https://azurebrasil.cloud) (PT-BR). All episodes: [maf-azurebrasil-hub](https://carlosmachel.github.io/maf-azurebrasil-hub/)
 - **Ep. 28 — [maf-video-28](https://github.com/carlosmachel/maf-video-28)** — Sample code for a video walkthrough on **evaluating AI agents** built with the [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) and Azure AI Foundry.
-- **Ep. 29 — [maf-video-29](https://github.com/carlosmachel/maf-video-29)** — Confira o repositório do episódio.
+- **Ep. 29 — [Da conversa ao workflow: evoluindo agentes com o Microsoft Agent Framework (.NET)](https://github.com/carlosmachel/maf-video-29)** — Quatro demos em C#/.NET sobre o mesmo cenário de negócio (um "Analista de
 - **Ep. 30 — [maf-video-30](https://github.com/carlosmachel/maf-video-30)** — Confira o repositório do episódio.
 <!-- EPISODES:END -->
