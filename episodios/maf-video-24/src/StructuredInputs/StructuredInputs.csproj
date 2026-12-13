@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <NoWarn>OPENAI001;SCME0001</NoWarn>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Azure.AI.Projects" Version="2.1.0-beta.3" />
+      <PackageReference Include="Azure.AI.Projects.OpenAI" Version="2.0.0-beta.1" />
+      <PackageReference Include="Azure.Identity" Version="1.21.0" />
+      <PackageReference Include="dotenv.net" Version="4.0.2" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Include="Data\**\*.md" CopyToOutputDirectory="PreserveNewest" />
+      <None Update=".env">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
+
+</Project>

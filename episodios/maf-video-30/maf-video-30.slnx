@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Artifacts/">
+    <File Path="LICENSE" />
+    <File Path="README.md" />
+    <File Path="demo-script.md" />
+    <File Path="slides\index.html" />
+  </Folder>
+  <Project Path="src/JacketConcierge/JacketConcierge.csproj" />
+</Solution>

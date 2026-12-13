@@ -427,3 +427,12 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+.idea
+# Local-only files (kept out of the published repo)
+.idea/
+.DS_Store
+*.DotSettings.user
+.vscode/
+.claude/settings.local.json
+appsettings.Local.json
