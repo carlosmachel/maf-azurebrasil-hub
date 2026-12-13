@@ -18,6 +18,7 @@ get_description() {
     /^# / { seen=1; next }
     seen && /^[[:space:]]*$/ { next }
     seen && /^!\[/ { next }
+    seen && /^>/ { next }
     seen && /^#/ { next }
     seen { gsub(/^[[:space:]]+|[[:space:]]+$/, ""); print; exit }
   ' "$1" 2>/dev/null
