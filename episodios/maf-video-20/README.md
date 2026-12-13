@@ -1,5 +1,7 @@
 # maf-video-20 — Microsoft Foundry Memory
 
+> ▶️ **Watch the video (PT-BR):** [Agent Framework + Foundry Memory: memória entre sessões e segurança com Managed Identity](https://www.youtube.com/watch?v=6f-1cYknDZU&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 Demonstrates how an AI agent can learn a user's writing style from example LinkedIn posts and reproduce it faithfully — even across completely new sessions — using **Microsoft Foundry Memory**.
 
 ## What it does

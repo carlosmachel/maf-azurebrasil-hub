@@ -1,5 +1,7 @@
 # maf-video-21 — Vibe Coding Research Agent
 
+> ▶️ **Watch the video (PT-BR):** [Criei um Agente que Pesquisa a Web por Mim (Usando Só C# + Foundry + MAF)](https://www.youtube.com/watch?v=1yLTYDNxH6E&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 A console-based AI agent built on **Microsoft Agents AI** and **Azure AI Foundry** that researches AI developer tools and the vibe coding ecosystem. The agent streams responses, supports plan/execute modes, persists file memory across sessions, and can fetch and convert web pages to Markdown on demand.
 
 ## Architecture

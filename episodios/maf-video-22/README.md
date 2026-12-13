@@ -1,5 +1,7 @@
 # ToolbBoxTools — Code Review Agent with Azure AI Foundry Toolbox via MCP
 
+> ▶️ **Watch the video (PT-BR):** [MAF + MCP na prática: conecte agentes .NET ao Foundry Toolbox com Semgrep](https://www.youtube.com/watch?v=OtsFpSHvI04&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 A .NET 10 console application that demonstrates how to build an AI code review agent using **Azure AI Foundry**, **Microsoft Agents SDK**, and **Model Context Protocol (MCP)**. The agent connects to a Foundry Toolbox backed by the Roslyn Analyzers repository (via GitMCP), then generates a structured markdown report for a given C# file.
 
 ## How it works

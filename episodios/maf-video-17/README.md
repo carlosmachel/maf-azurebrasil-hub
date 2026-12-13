@@ -1,5 +1,7 @@
 # Mixed Workflow — Agents + Executors
 
+> ▶️ **Watch the video (PT-BR):** [Mixed Workflows no MAF: Combinando Executores, Edges e AI Agents em um Pipeline Real](https://www.youtube.com/watch?v=G5DFQdqEZAg&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 Example of mixing **AI agents** and **custom executors** in a single workflow using the [`Microsoft.Agents.AI.Workflows`](https://www.nuget.org/packages/Microsoft.Agents.AI.Workflows) package.
 
 The workflow implements a **Code Review pipeline** that combines deterministic static analysis with AI-powered qualitative review and executive summarization.

@@ -1,5 +1,7 @@
 # MAF Video 09 - Microsoft Agent Framework with Model Context Protocol
 
+> ▶️ **Watch the video (PT-BR):** [MCP + Microsoft Agent Framework: 3 Demos Práticas que Você Precisa Ver](https://www.youtube.com/watch?v=xnG8NWJ_5wc&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 This repository contains the code for the ninth video in the Microsoft Agent Framework (MAF) playlist on the [AzureBrasil.Cloud](https://azurebrasil.cloud) channel.
 
 ## Project Overview

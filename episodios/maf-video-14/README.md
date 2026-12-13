@@ -3,6 +3,8 @@
 
 # 🧠 Compaction Pipeline — Conceitos (Agent Framework)
 
+> ▶️ **Watch the video (PT-BR):** [Microsoft Agent Framework: Por que seu Agente .NET Para Após 30 Mensagens](https://www.youtube.com/watch?v=FSVa93SRmD0&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 ## 📌 Visão Geral
 
 O **Compaction Pipeline** é uma estratégia para reduzir o histórico de conversas enviado para o LLM, mantendo o contexto essencial enquanto controla:

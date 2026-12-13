@@ -1,6 +1,6 @@
 # Ep. 19 — Code Interpreter with Microsoft Foundry
 
-> Part of the **Microsoft Agent Framework** video series on [AzureBrasil.Cloud](https://azurebrasil.cloud) (PT-BR). All episodes: [maf-azurebrasil-hub](https://carlosmachel.github.io/maf-azurebrasil-hub/)
+> ▶️ **Watch the video (PT-BR):** [Microsoft Foundry + Microsoft Agent Framework para automatizar relatório financeiro com IA](https://www.youtube.com/watch?v=wy9KNtBZETQ&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
 
 A **revenue report agent**: it calls a C# function to fetch monthly revenue, then uses the hosted **Code Interpreter** to build a matplotlib chart, a CSV and a PDF report (reportlab). The program downloads the generated files from the Code Interpreter container.
 

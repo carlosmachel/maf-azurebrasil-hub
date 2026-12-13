@@ -1,5 +1,7 @@
 # maf-video-28
 
+> ▶️ **Watch the video (PT-BR):** [Evaluation no Microsoft Foundry com Agent Framework (.NET): do código ao portal](https://www.youtube.com/watch?v=gVCM1ZVZOgo&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 Sample code for a video walkthrough on **evaluating AI agents** built with the [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) and Azure AI Foundry.
 
 The repository is a small .NET 10 solution with three standalone console projects, each demonstrating a different agent evaluation technique:

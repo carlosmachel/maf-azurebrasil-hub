@@ -1,5 +1,7 @@
 # Agent Skills — Microsoft.Agents.AI
 
+> ▶️ **Watch the video (PT-BR):** [Como Usar Agent Skills e Progressive Disclosure no Microsoft Agent Framework .NET](https://www.youtube.com/watch?v=K3-GFci1Qj0&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 Example of using **`FileAgentSkillsProvider`** from the [`Microsoft.Agents.AI`](https://www.nuget.org/packages/Microsoft.Agents.AI) package to give an AI agent "skills" via Markdown files.
 
 The agent acts as a **Contoso** corporate assistant and has two skills:

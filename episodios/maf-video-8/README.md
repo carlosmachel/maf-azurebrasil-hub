@@ -1,5 +1,7 @@
 # Microsoft Agent Framework - DevUI Demo
 
+> ▶️ **Watch the video (PT-BR):** [Como Usar o DevUI do Microsoft Agent Framework para Monitorar Workflows na Prática](https://www.youtube.com/watch?v=YkfJ7Jzz9_8&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 This repository contains the source code for the eighth video in the Microsoft Agent Framework playlist on the AzureBrasil.Cloud channel.
 
 ## 📖 Overview

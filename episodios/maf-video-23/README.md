@@ -1,6 +1,6 @@
 # Ep. 23 — Harness Agent with background sub-agents
 
-> Part of the **Microsoft Agent Framework** video series on [AzureBrasil.Cloud](https://azurebrasil.cloud) (PT-BR). All episodes: [maf-azurebrasil-hub](https://carlosmachel.github.io/maf-azurebrasil-hub/)
+> ▶️ **Watch the video (PT-BR):** [Como Fazer Seus Agentes de IA Trabalharem Ao Mesmo Tempo | Microsoft Agent Framework](https://www.youtube.com/watch?v=ppwpWbJHp-4&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
 
 A **stock price researcher** built with `Microsoft.Agents.AI.Harness`. The parent agent receives a list of tickers, starts one **background web-search sub-agent per ticker** concurrently, waits for all of them and returns a summary table.
 

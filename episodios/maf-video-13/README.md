@@ -1,6 +1,6 @@
 # Ep. 13 — Observabilidade com OpenTelemetry
 
-Parte da série [Microsoft Agent Framework](https://www.youtube.com/playlist?list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · índice de todos os episódios no [maf-azurebrasil-hub](https://github.com/carlosmachel/maf-azurebrasil-hub).
+> ▶️ **Watch the video (PT-BR):** [OpenTelemetry em Agentes .NET: veja TUDO que o agente fez (e onde travou)](https://www.youtube.com/watch?v=21x5RpSnV6s&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
 
 Um agente de console (`ChatClientAgent`) com duas tools — clima e câmbio — instrumentado com OpenTelemetry. Traces, métricas e logs vão via OTLP para o **Aspire Dashboard**, onde dá para ver cada chamada ao modelo, cada tool e o tempo de cada etapa.
 

@@ -1,6 +1,6 @@
 # Ep. 10 — Long-term memory with `ChatHistoryMemoryProvider`
 
-> Part of the **Microsoft Agent Framework** video series on [AzureBrasil.Cloud](https://azurebrasil.cloud) (PT-BR). All episodes: [maf-azurebrasil-hub](https://carlosmachel.github.io/maf-azurebrasil-hub/)
+> ▶️ **Watch the video (PT-BR):** [Como Dar Memória a um Agente de IA com C#, Azure OpenAI e Microsoft Agent Framework](https://www.youtube.com/watch?v=DGgPugLeTho&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
 
 An agent that remembers user preferences **across sessions**. Every message is embedded and stored in a vector store; when a new session starts, the provider runs a semantic search over the user's past conversations and injects the relevant snippets into the context.
 

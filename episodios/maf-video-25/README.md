@@ -1,5 +1,7 @@
 # Permission-Aware RAG with SQL Server VECTOR + Microsoft Agent Framework
 
+> ▶️ **Watch the video (PT-BR):** [RAG com Controle de Acesso Real: SQL Server VECTOR + Entity Framework + Microsoft Agent Framework](https://www.youtube.com/watch?v=wH4RNsVlgFs&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 This demo shows how to build a RAG agent whose retrieval is filtered by per-user file permissions. Each user only receives answers grounded in documents they have access to — enforced at the SQL query level using the native `VECTOR` type in SQL Server 2025, with an optional in-memory caching layer that can be invalidated on demand.
 
 ## Architecture

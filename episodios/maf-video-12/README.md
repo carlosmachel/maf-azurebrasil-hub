@@ -1,6 +1,6 @@
 # Ep. 12 — Reasoning models + tools (multi-hop)
 
-> Part of the **Microsoft Agent Framework** video series on [AzureBrasil.Cloud](https://azurebrasil.cloud) (PT-BR). All episodes: [maf-azurebrasil-hub](https://carlosmachel.github.io/maf-azurebrasil-hub/)
+> ▶️ **Watch the video (PT-BR):** [Reasoning em .NET: Como Ativar IA que PENSA Antes de Agir no Microsoft Agents Framework](https://www.youtube.com/watch?v=bF6xZdXE_Uw&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
 
 An HR assistant that uses a **reasoning model through the Responses API** and chains several tool calls to answer questions that no single tool can answer by itself.
 

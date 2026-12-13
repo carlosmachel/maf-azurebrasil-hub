@@ -1,6 +1,6 @@
 # Ep. 27 — Foundry Hosted Agents (.NET)
 
-> Part of the **Microsoft Agent Framework** video series on [AzureBrasil.Cloud](https://azurebrasil.cloud) (PT-BR). All episodes: [maf-azurebrasil-hub](https://carlosmachel.github.io/maf-azurebrasil-hub/)
+> ▶️ **Watch the video (PT-BR):** [Microsoft Foundry Hosted Agents #1: Fundamentos, Invocations vs Responses (.NET)](https://www.youtube.com/watch?v=1cAKE3PLoEc&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
 
 Three ways to run your own container as a **Foundry Hosted Agent**, each deployable with `azd`. Each project has its own README with run and deploy steps.
 

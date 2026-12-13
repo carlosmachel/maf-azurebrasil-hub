@@ -2,6 +2,16 @@
 
 > Série **Microsoft Agent Framework** no [AzureBrasil.Cloud](https://azurebrasil.cloud). Episódios 8 em diante: [maf-azurebrasil-hub](https://carlosmachel.github.io/maf-azurebrasil-hub/)
 
+## ▶️ Vídeos
+
+1. [Microsoft Agent Framework: Introdução Completa](https://www.youtube.com/watch?v=nrFJkc8laj8&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--)
+2. [Microsoft Agent Framework: Explorando Contexto e Threads](https://www.youtube.com/watch?v=Qi8Ys1dXLM0&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--)
+3. [Integre AI Functions e Aprovações Humanas](https://www.youtube.com/watch?v=d-QwElK-YBY&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--)
+4. [Como Usar Microsoft Agent Framework Middleware para Melhorar Segurança](https://www.youtube.com/watch?v=Wz2AQ8ntNr0&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--)
+5. [Extraindo Dados de Imagens com Microsoft Agent Framework](https://www.youtube.com/watch?v=5TfGmLdmBQo&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--)
+6. [Memória no Microsoft Agent Framework: Adicionando Contexto ao Usuário](https://www.youtube.com/watch?v=qwW7bGwGFQM&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--)
+7. [Streaming no Microsoft Agent Framework: comunicação com Frontend e métricas de tokens](https://www.youtube.com/watch?v=lpUNu6Vdo7s&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--)
+
 Repositório com exemplos práticos do **Microsoft Agent Framework (MAF)** desenvolvidos para a série de vídeos no YouTube.
 
 ## 📋 Sobre o Projeto
